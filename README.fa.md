@@ -6,7 +6,8 @@
 
 [English](README.md) · [فارسی](README.fa.md) · [وب‌سایت](https://embednet.systems)
 
-</div>
+![وضعیت](https://img.shields.io/badge/status-in%20build-0969da?style=flat-square) ![هسته](https://img.shields.io/badge/core-private-57606a?style=flat-square) ![شاهد](https://img.shields.io/badge/evidence-dated%202026--12--25-1a7f37?style=flat-square)
+
 
 <div dir="rtl">
 
@@ -42,4 +43,18 @@
 - داده مال صاحبش است و داده‌ی عملیاتی داروخانه هرگز تجمیع نمی‌شود.
 - شاهد بر ادعا مقدم است: قدم‌های کوچک، تست، سند تصمیم معماری و بازبینی مستقل.
 
-</div>
+## همه‌ی کارها در یک نگاه — ۲۰۲۶-۱۲-۲۵
+
+| پروژه | وضعیت | شاهد | ویترین |
+| --- | --- | --- | --- |
+| EmbedPhama | در حال ساخت | ۱۴۹ تست سبز، ۱۳ درخواست ادغام‌شده، ۱۴ سند تصمیم | [ویترین](https://github.com/hosseintajdari/EmbedPhama-showcase) |
+| Bale Salon | اثبات در سالن اول | ۸ درخواست ادغام‌شده | [ویترین](https://github.com/hosseintajdari/bale-salon-showcase) |
+| EmbedCommander | سرویس زنده | زنده از ۲۰۲۶-۱۲-۲۳ | [ویترین](https://github.com/hosseintajdari/EmbedCommander-showcase) |
+| EXOCORTEX | در حال ساخت | ۶ جریان کاری قطعی، ۲ درخواست ادغام‌شده | [ویترین](https://github.com/hosseintajdari/exocortex-showcase) |
+| Grayten SMS Forwarder | در حال ساخت | خواندن پیامک فارسی تأییدشده | [ویترین](https://github.com/hosseintajdari/grayten-sms-forwarder-showcase) |
+| PharmaStock | مرحله‌ی داده‌ی ساختگی | ۶ درخواست ادغام‌شده | [ویترین](https://github.com/hosseintajdari/PharmaStock-showcase) |
+| Bale-EMS (Khoob Yar) | ارزیابی ساختگی | ۱۰۸ تست، ۱۷ درخواست ادغام‌شده | [ویترین](https://github.com/hosseintajdari/Bale-EMS-showcase) |
+| dev-setup | در استفاده‌ی روزانه | ۳ درخواست ادغام‌شده | [ویترین](https://github.com/hosseintajdari/dev-setup-showcase) |
+| AGY Adaptor | متوقف | ۳ درخواست باز با تست قرمز | [ویترین](https://github.com/hosseintajdari/agy-adaptor-showcase) |
+
+جمع خوانده‌شده در ۲۰۲۶-۱۲-۲۵: **۲۵۷ تست خودکار سبز**، **۴۹ درخواست ادغام‌شده**، **۹ ویترین عمومی**، **بدون هیچ داده‌ی عملیاتی منتشرشده**.
