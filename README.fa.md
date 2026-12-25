@@ -60,3 +60,18 @@
 جمع خوانده‌شده در ۲۰۲۶-۱۲-۲۵: **۲۵۷ تست خودکار سبز**، **۴۹ درخواست ادغام‌شده**، **۹ ویترین عمومی**، **بدون هیچ داده‌ی عملیاتی منتشرشده**.
 
 </div>
+
+---
+
+## آمار فعالیت
+
+<div align="center">
+<table>
+<tr>
+<td align="center" bgcolor="#0d1117"><font color="#3fb950"><b>۸۹۸</b></font><br><font color="#c9d1d9">کامیت</font></td>
+<td align="center" bgcolor="#0d1117"><font color="#3fb950"><b>۱۷۶</b></font><br><font color="#c9d1d9">پول‌ریکوئست</font></td>
+<td align="center" bgcolor="#0d1117"><font color="#3fb950"><b>۲۹۴</b></font><br><font color="#c9d1d9">ایشو</font></td>
+</tr>
+</table>
+<sub>مجموع همه‌ی ریپوها، باز و بسته · شمارش ۲۰۲۶-۱۲-۲۵</sub>
+</div>
