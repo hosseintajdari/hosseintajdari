@@ -66,12 +66,6 @@
 ## آمار فعالیت
 
 <div align="center">
-<table>
-<tr>
-<td align="center" bgcolor="#0d1117"><font color="#3fb950"><b>۸۹۸</b></font><br><font color="#c9d1d9">کامیت</font></td>
-<td align="center" bgcolor="#0d1117"><font color="#3fb950"><b>۱۷۶</b></font><br><font color="#c9d1d9">پول‌ریکوئست</font></td>
-<td align="center" bgcolor="#0d1117"><font color="#3fb950"><b>۲۹۴</b></font><br><font color="#c9d1d9">ایشو</font></td>
-</tr>
-</table>
-<sub>مجموع همه‌ی ریپوها، باز و بسته · شمارش ۲۰۲۶-۱۲-۲۵</sub>
+<img alt="Commits: 898" src="https://img.shields.io/badge/Commits-898-3fb950?style=flat-square&labelColor=0d1117"> <img alt="Pull_requests: 176" src="https://img.shields.io/badge/Pull_requests-176-3fb950?style=flat-square&labelColor=0d1117"> <img alt="Issues: 294" src="https://img.shields.io/badge/Issues-294-3fb950?style=flat-square&labelColor=0d1117">
+<br><sub>مجموع همه‌ی ریپوها، باز و بسته · شمارش ۲۰۲۶-۱۲-۲۵</sub>
 </div>
