@@ -1,12 +1,11 @@
-<div align="center">
-
 # Hossein Tajdari
 
 **PharmD · HealthTech Product Builder · Pharmacy Operations & Digital Health**
 
 [English](README.md) · [فارسی](README.fa.md) · [Website](https://embednet.systems)
 
-</div>
+![Status](https://img.shields.io/badge/status-in%20build-0969da?style=flat-square) ![Core](https://img.shields.io/badge/core-private-57606a?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-dated%202026--12--25-1a7f37?style=flat-square)
+
 
 I am a pharmacist and pharmacy owner who builds the software my own
 profession needs. My work starts from real pharmacy operations — prescriptions,
@@ -50,7 +49,18 @@ Showcases are published separately; operational code and data stay private.
 EmbedPhama: proving the integrated pharmacy workbench in a real pharmacy,
 then first-wave deployment on an always-on in-pharmacy box.
 
-![EmbedPhama verified build evidence](https://raw.githubusercontent.com/hosseintajdari/EmbedPhama-showcase/main/assets/evidence.svg)
+## All work, at a glance — 2026-12-25
 
-<sub>Figures read from the private core repository on 2026-12-25. No third-party
-stat trackers are embedded on this page.</sub>
+| Project | State | Evidence | Showcase |
+| --- | --- | --- | --- |
+| EmbedPhama | In build | 149 green tests, 13 merged PRs, 14 ADRs | [Showcase](https://github.com/hosseintajdari/EmbedPhama-showcase) |
+| Bale Salon | First-salon proof | 8 merged PRs, ~950 KB TypeScript | [Showcase](https://github.com/hosseintajdari/bale-salon-showcase) |
+| EmbedCommander | Live service | Live since 2026-12-23, 0 open issues | [Showcase](https://github.com/hosseintajdari/EmbedCommander-showcase) |
+| EXOCORTEX | In build | 6 deterministic workflows, 2 merged PRs | [Showcase](https://github.com/hosseintajdari/exocortex-showcase) |
+| Grayten SMS Forwarder | In build | Persian SMS read verified, sending open | [Showcase](https://github.com/hosseintajdari/grayten-sms-forwarder-showcase) |
+| PharmaStock | Synthetic-data stage | 6 merged PRs | [Showcase](https://github.com/hosseintajdari/PharmaStock-showcase) |
+| Bale-EMS (Khoob Yar) | Synthetic evaluation | 108 tests passed, 17 merged PRs | [Showcase](https://github.com/hosseintajdari/Bale-EMS-showcase) |
+| dev-setup | In daily use | 3 merged PRs, Windows + Linux | [Showcase](https://github.com/hosseintajdari/dev-setup-showcase) |
+| AGY Adaptor | Paused | 3 open PRs, CI red — stated plainly | [Showcase](https://github.com/hosseintajdari/agy-adaptor-showcase) |
+
+Totals across the private cores, read 2026-12-25: **257 automated tests green** where suites exist, **49 merged pull requests** counted above, **9 public showcases**, **0 operational data published**.
