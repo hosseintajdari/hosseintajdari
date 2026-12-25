@@ -24,6 +24,15 @@
 - [bale-med](https://github.com/hosseintajdari/bale-med):
   دستیار جریان کاری داروخانه با بازبینی داروساز و تحویل به انسان.
 
+- [ویترین سالن بله](https://github.com/hosseintajdari/bale-salon-showcase): مدیریت سالن با احترام به مشتری و صاحب سالن.
+- [ویترین امبدکامندر](https://github.com/hosseintajdari/EmbedCommander-showcase): مدیریت دستگاه از راه دور؛ مال خودمان، نه اجاره‌ای.
+- [ویترین اگزوکورتکس](https://github.com/hosseintajdari/exocortex-showcase): لایه‌ی هوش شخصی که شاهدش را نشان می‌دهد.
+- [ویترین فوروارد پیامک گریتن](https://github.com/hosseintajdari/grayten-sms-forwarder-showcase): مودمی که پیام‌های خودش را می‌رساند.
+- [ویترین فارمااستاک](https://github.com/hosseintajdari/PharmaStock-showcase): شمارش موجودی داروخانه با سابقه‌ی قابل ممیزی.
+- [ویترین بله‌ای‌ام‌اس (خوب‌یار)](https://github.com/hosseintajdari/Bale-EMS-showcase): پیش‌نویس یادداشت بالینی از دیکته، با بازبینی پزشک.
+- [ویترین ستاپ توسعه](https://github.com/hosseintajdari/dev-setup-showcase): یک محیط کدنویسی یکپارچه روی همه‌ی ماشین‌ها.
+- [ویترین آداپتور ای‌جی‌وای](https://github.com/hosseintajdari/Agy-adaptor-showcase): چهره‌ی سازگار با استاندارد برای یک ابزار خط فرمان.
+
 ## روش ساختن
 
 - کاربر واقعی اول است: تکنسین تازه‌کار در صف و بیمار سالمند جلوی پیشخوان
