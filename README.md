@@ -21,6 +21,15 @@ into calm, usable systems.
 | [Bale-Med-Prices](https://github.com/hosseintajdari/Bale-Med-Prices) | Drug price transparency platform for Iranian pharmacists, live bots on Bale and Telegram | Public |
 | [bale-med](https://github.com/hosseintajdari/bale-med) | Safety-first pharmacy workflow assistant with pharmacist-reviewed intake and human handoff | Public |
 
+| [Bale Salon showcase](https://github.com/hosseintajdari/bale-salon-showcase) | Salon management that respects the client and the owner. | Showcase; core private |
+| [EmbedCommander showcase](https://github.com/hosseintajdari/EmbedCommander-showcase) | Remote device management, owned not rented. | Showcase; core private |
+| [EXOCORTEX showcase](https://github.com/hosseintajdari/exocortex-showcase) | A personal intelligence layer that shows its evidence. | Showcase; core private |
+| [Grayten SMS Forwarder showcase](https://github.com/hosseintajdari/grayten-sms-forwarder-showcase) | A modem that forwards its own messages. | Showcase; core private |
+| [PharmaStock showcase](https://github.com/hosseintajdari/PharmaStock-showcase) | Pharmacy stock counts with an audit trail. | Showcase; core private |
+| [Bale-EMS (Khoob Yar) showcase](https://github.com/hosseintajdari/Bale-EMS-showcase) | Clinician-reviewed SOAP drafts from dictation. | Showcase; core private |
+| [dev-setup showcase](https://github.com/hosseintajdari/dev-setup-showcase) | One canonical developer environment, every machine. | Showcase; core private |
+| [AGY Adaptor showcase](https://github.com/hosseintajdari/Agy-adaptor-showcase) | An OpenAI-compatible face for a CLI endpoint. | Showcase; core private |
+
 Private work in progress also covers salon management, remote device
 management, a personal agentic intelligence layer and pharmacy inventory.
 Showcases are published separately; operational code and data stay private.
