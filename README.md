@@ -64,3 +64,18 @@ then first-wave deployment on an always-on in-pharmacy box.
 | AGY Adaptor | Paused | 3 open PRs, CI red — stated plainly | [Showcase](https://github.com/hosseintajdari/agy-adaptor-showcase) |
 
 Totals across the private cores, read 2026-12-25: **257 automated tests green** where suites exist, **49 merged pull requests** counted above, **9 public showcases**, **0 operational data published**.
+
+---
+
+## Activity
+
+<div align="center">
+<table>
+<tr>
+<td align="center" bgcolor="#0d1117"><font color="#3fb950"><b>898</b></font><br><font color="#c9d1d9">Commits</font></td>
+<td align="center" bgcolor="#0d1117"><font color="#3fb950"><b>176</b></font><br><font color="#c9d1d9">Pull requests</font></td>
+<td align="center" bgcolor="#0d1117"><font color="#3fb950"><b>294</b></font><br><font color="#c9d1d9">Issues</font></td>
+</tr>
+</table>
+<sub>Totals across my repositories, open and closed · counted 2026-12-25</sub>
+</div>
